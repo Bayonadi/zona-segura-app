@@ -1,0 +1,64 @@
+# Zona Segura — .gitignore
+
+# ========================
+# Node.js
+# ========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# Archivos de entorno (¡NUNCA subir!)
+# ========================
+.env
+.env.local
+.env.*.local
+*.env
+
+# ========================
+# Build outputs
+# ========================
+dist/
+build/
+out/
+
+# ========================
+# Base de datos SQLite
+# ========================
+*.db
+*.db-shm
+*.db-wal
+
+# ========================
+# IDE / Editores
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs
+# ========================
+logs/
+*.log
+
+# ========================
+# TypeScript
+# ========================
+*.tsbuildinfo
+
+# ========================
+# Test coverage
+# ========================
+coverage/
+.nyc_output/
+
+# ========================
+# Misc
+# ========================
+.cache/
+.temp/
